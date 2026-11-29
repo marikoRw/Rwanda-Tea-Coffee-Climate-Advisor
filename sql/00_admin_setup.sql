@@ -33,3 +33,4 @@ GRANT READ, WRITE ON DIRECTORY climate_dir TO climate_class;
 
 -- Check: both users should be listed.
 SELECT username FROM all_users WHERE username LIKE 'CLIMATE%';
+-- testing
